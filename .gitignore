@@ -1,0 +1,8 @@
+.env*
+*.pem
+*.key
+*.log
+*.csv
+local/
+.cindy/
+.DS_Store
